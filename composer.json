@@ -7,7 +7,7 @@
         "vlucas/phpdotenv": "^5.6",
         "comtele/comtele_sdk": "^1.1",
         "gemini-api-php/client": "^1.4",
-        "symfony/http-client": "^7.1",
+        "symfony/http-client": "^8.2",
         "nyholm/psr7": "^1.8"
     },
     "autoload": {
